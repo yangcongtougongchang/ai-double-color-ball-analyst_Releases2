@@ -1,19 +1,32 @@
 {
   "source": "500-xml",
-  "updatedAt": "2026-11-28 21:09:05",
-  "latestIssue": "26136",
-  "totalCount": 3533,
+  "updatedAt": "2026-11-29 21:24:10",
+  "latestIssue": "26137",
+  "totalCount": 3534,
   "latestAnnouncement": {
-    "issue": "26136",
-    "jackpotAmount": 1164322060,
-    "firstPrizeCount": 7,
-    "firstPrizeAmount": 7654058,
-    "secondPrizeCount": 138,
-    "secondPrizeAmount": 168282,
-    "salesAmount": 417083012,
-    "drawDate": "2026-11-26"
+    "issue": "26137",
+    "jackpotAmount": 1162269780,
+    "firstPrizeCount": 12,
+    "firstPrizeAmount": 6755991,
+    "secondPrizeCount": 369,
+    "secondPrizeAmount": 71381,
+    "salesAmount": 450203166,
+    "drawDate": "2026-11-29"
   },
   "draws": [
+    {
+      "issue": "26137",
+      "drawDate": "2026-11-29 21:15:00",
+      "redBalls": [
+        2,
+        7,
+        9,
+        12,
+        18,
+        29
+      ],
+      "blueBall": 12
+    },
     {
       "issue": "26136",
       "drawDate": "2026-11-26 21:15:00",
